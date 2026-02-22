@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mood Tracker App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>😊 Mood Tracker</h1>
+    <span class="badge">Today's Mood</span>
+    <p id="date"></p>
+
+    <div id="moodBox">
+      <p id="currentMood">You haven't selected a mood yet!</p>
+      <p id="message"></p>
+    </div>
+
+    <div class="buttons">
+      <button class="moodBtn" data-mood="Happy">😄 Happy</button>
+      <button class="moodBtn" data-mood="Sad">😢 Sad</button>
+      <button class="moodBtn" data-mood="Angry">😠 Angry</button>
+      <button class="moodBtn" data-mood="Surprised">😮 Surprised</button>
+      <button class="moodBtn" data-mood="Loving">😍 Loving</button>
+    </div>
+
+    <button id="undoBtn">↩️ Undo Last Mood</button>
+    <button id="viewBtn">📜 View Past Moods</button>
+
+    <hr>
+
+    <div id="pastMoods">
+      <h3>Past Moods</h3>
+      <ul id="moodList"></ul>
+    </div>
+
+    <p class="footer">Simple Mood Tracker App</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
